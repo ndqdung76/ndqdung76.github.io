@@ -12,7 +12,7 @@
     {
       "true": true,
       "find": "http://10.238.200.17:9005",
-      "replace": "https://cube-acid-tee-quite.trycloudflare.com"
+      "replace": "https://arising-phpbb-ram-souls.trycloudflare.com"
     }
   ]
 }
