@@ -1,16 +1,16 @@
 {
-  "enabled": true,
+  "enabled": false,
   "enableApiBaseUrl": false,
   "apiBaseUrl": "https://aye-installations-idle-hope.trycloudflare.com/api",
   "webUrl": "https://aye-installations-idle-hope.trycloudflare.com",
   "rules": [
     {
-      "true": true,
+      "enabled": false,
       "find": "http://10.238.200.17:9000",
       "replace": "https://photographic-isolated-process-airline.trycloudflare.com"
     },
     {
-      "true": true,
+      "enabled": false,
       "find": "http://10.238.200.17:9005",
       "replace": "https://arising-phpbb-ram-souls.trycloudflare.com"
     }
