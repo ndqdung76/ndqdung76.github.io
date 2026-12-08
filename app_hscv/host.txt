@@ -1,4 +1,4 @@
 {
   "enabled": true,
-  "url": "https://scanner-desperate-pavilion-galaxy.trycloudflare.com/v3"
+  "url": "https://rays-reasonably-carlos-sunday.trycloudflare.com/v3"
 }
