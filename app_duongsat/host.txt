@@ -12,7 +12,7 @@
     {
       "enabled": true,
       "find": "http://10.238.200.17:9005",
-      "replace": "https://truck-lesser-buyer-explaining.trycloudflare.com"
+      "replace": "https://prince-supply-sector-explanation.trycloudflare.com"
     }
   ]
 }
