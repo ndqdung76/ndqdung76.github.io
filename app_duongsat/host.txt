@@ -12,7 +12,7 @@
     {
       "enabled": true,
       "find": "http://10.238.200.17:9005",
-      "replace": "https://participants-janet-lecture-gravity.trycloudflare.com"
+      "replace": "https://truck-lesser-buyer-explaining.trycloudflare.com"
     }
   ]
 }
