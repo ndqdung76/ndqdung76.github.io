@@ -7,12 +7,12 @@
     {
       "enabled": true,
       "find": "http://10.238.200.17:9000",
-      "replace": "https://participants-janet-lecture-gravity.trycloudflare.com"
+      "replace": "https://anytime-talented-rugs-receives.trycloudflare.com"
     },
     {
       "enabled": true,
       "find": "http://10.238.200.17:9005",
-      "replace": "https://prince-supply-sector-explanation.trycloudflare.com"
+      "replace": "https://anytime-talented-rugs-receives.trycloudflare.com"
     }
   ]
 }
